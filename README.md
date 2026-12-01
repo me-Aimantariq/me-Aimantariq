@@ -1,149 +1,152 @@
 
+
+<!-- ═══════════════════════════════════════════════ -->
+<!--              AIMAN TARIQ | PROFILE              -->
+<!-- ═══════════════════════════════════════════════ -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:050505,50:00FFB3,100:00CFFF&height=250&section=header&text=AIMAN%20TARIQ&fontSize=65&fontColor=FFFFFF&animation=twinkling&stroke=00FFB3&strokeWidth=2" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:050816,50:101B3D,100:00F5D4&text=AIMAN%20TARIQ&fontColor=FFFFFF&fontSize=65&fontAlignY=45&desc=FULL%20STACK%20DEVELOPER&descSize=18&descAlignY=65&animation=twinkling&stroke=00F5D4&strokeWidth=1" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=900&color=00FFB3&center=true&vCenter=true&width=700&lines=Hey+There!+I'm+Aiman+Tariq;Full+Stack+Developer;Building+Digital+Experiences;Code.+Create.+Innovate." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=900&color=00F5D4&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+space+%F0%9F%91%8B;Turning+ideas+into+code+%E2%9C%A8;Learning+%E2%80%A2+Building+%E2%80%A2+Growing;Exploring+the+world+of+Full+Stack+Development" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/Developer-Full%20Stack-00FFB3?style=for-the-badge&logo=codeforces&logoColor=black"/>
-<img src="https://img.shields.io/badge/Location-Karachi%2C%20Pakistan-00CFFF?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+<img src="https://komarev.com/ghpvc/?username=me-Aimantariq&style=for-the-badge&color=00F5D4&label=PROFILE+VIEWS" />
+<img src="https://img.shields.io/badge/LOCATION-Karachi%2C%20Pakistan-101B3D?style=for-the-badge&logo=googlemaps&logoColor=00F5D4" />
+<img src="https://img.shields.io/badge/STATUS-Always%20Learning-101B3D?style=for-the-badge&logo=github&logoColor=00F5D4" />
 
 </div>
 
 ---
 
-<h2 align="center">⚡ WHO AM I?</h2>
+## `01 // ABOUT ME`
 
-```javascript
-const aiman = {
-    name: "Aiman Tariq",
-    username: "me-Aimantariq",
-    role: "Full Stack Developer",
-    location: "Karachi, Pakistan",
+<table>
+<tr>
+<td width="58%" valign="top">
 
-    interests: [
-        "Web Development",
-        "Frontend Development",
-        "Backend Development",
-        "API Integration",
-        "Software Development"
-    ],
+### Hey, I'm Aiman Tariq! 👩‍💻
 
-    currentlyLearning: "Full Stack Development",
-    mindset: "Never Stop Learning 🚀"
-};
+I'm an aspiring **Full Stack Developer** from Karachi, Pakistan.
 
-console.log("Welcome to my GitHub!");
-```
+I'm at the beginning of my development journey, exploring technologies and improving my skills by learning, experimenting, and building.
 
-## 🧬 ABOUT ME
+- 💻 Interested in Full Stack Development
+- 🌱 Currently learning and improving my coding skills
+- ⚡ Exploring frontend and backend technologies
+- 🧠 Believe in learning by doing
+- 🎯 Goal: Become a skilled Full Stack Developer
 
-Hello! I'm **Aiman Tariq**, an aspiring Full Stack Developer passionate about technology, programming and creative digital solutions.
+**My mindset:** Build. Break. Learn. Improve. Repeat.
 
-I enjoy exploring different technologies and learning how frontend, backend and databases work together to build modern applications.
+</td>
+<td width="42%" align="center" valign="middle">
 
-- 💻 Exploring Full Stack Development
-- 🌐 Building responsive web experiences
-- ⚙️ Learning backend architecture
-- 🔌 Exploring API development and integration
-- 🗄️ Working with database technologies
-- 🚀 Improving my coding skills every day
-- 🎯 Focused on creating useful real-world projects
+<img width="100%" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+
+</td>
+</tr>
+</table>
 
 ---
 
-## ⚡ TECH STACK & ARSENAL
+## `02 // TECH UNIVERSE`
 
-### 🎨 FRONTEND DEVELOPMENT
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap&theme=dark"/>
-</p>
-
-### ⚙️ BACKEND DEVELOPMENT
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,java,cs&theme=dark"/>
-</p>
-
-### 🗄️ DATABASE & API
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postman&theme=dark"/>
-</p>
-
-### 🛠️ TOOLS & ENVIRONMENT
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
-</p>
-
----
-
-## 💻 TECHNOLOGY BREAKDOWN
-
-| Area | Technologies |
-|:---|:---|
-| Frontend | HTML5, CSS3, JavaScript, React |
-| Backend | PHP, Laravel, Node.js, Express.js |
-| Programming | Java, C# |
-| Database | MongoDB, MySQL |
-| API | REST APIs, API Integration |
-| Tools | Git, GitHub, VS Code |
-
----
-
-## 📊 GITHUB ANALYTICS
+### Languages & Development Tools
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=me-Aimantariq&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=050505&title_color=00FFB3&icon_color=00CFFF&text_color=FFFFFF"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,java,php,cs&theme=dark" />
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=me-Aimantariq&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=050505&title_color=00FFB3&text_color=FFFFFF"/>
+### Frameworks & Backend
+
+<img src="https://skillicons.dev/icons?i=laravel,react,nodejs,express&theme=dark" />
 
 <br/><br/>
 
-<img width="95%" src="https://streak-stats.demolab.com?user=me-Aimantariq&theme=chartreuse-dark&hide_border=true&background=050505&ring=00FFB3&fire=00CFFF&currStreakLabel=00FFB3"/>
+### Databases & Tools
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,bootstrap,git,github,vscode,postman&theme=dark" />
 
 </div>
 
 ---
 
-## 🎯 MY MISSION
+## `03 // MY DEVELOPER JOURNEY`
 
-```text
-[01] Learn new technologies
-[02] Build creative applications
-[03] Master frontend development
-[04] Improve backend development
-[05] Create real-world projects
-[06] Contribute to the developer community
-```
+<div align="center">
+
+<img width="85%" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1000&color=00F5D4&center=true&vCenter=true&width=700&lines=Every+expert+was+once+a+beginner.;Every+line+of+code+is+a+new+lesson.;Small+steps.+Big+dreams.;The+journey+has+just+begun..." />
+
+</div>
+
+| Area | Current Focus |
+|:---|:---|
+| Frontend | HTML, CSS, JavaScript, React |
+| Backend | PHP, Laravel, Node.js, Express.js |
+| Programming | Java, C# |
+| Database | MongoDB, MySQL |
+| Tools | Git, GitHub, VS Code, Postman |
 
 ---
 
-## 🌐 CONNECT WITH ME
+## `04 // GITHUB STATISTICS`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=me-Aimantariq&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F5D4&icon_color=00F5D4&text_color=FFFFFF" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=me-Aimantariq&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00F5D4&text_color=FFFFFF" />
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com/?user=me-Aimantariq&theme=tokyonight&hide_border=true&background=050816&ring=00F5D4&fire=00F5D4&currStreakLabel=00F5D4" />
+
+</div>
+
+---
+
+## `05 // CURRENT MISSION`
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=00F5D4" />
+
+### 🚀 Becoming Better Every Day
+
+**01.** Strengthen programming fundamentals
+
+**02.** Improve frontend development skills
+
+**03.** Explore backend development
+
+**04.** Practice database management and APIs
+
+**05.** Build real-world projects and keep learning
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=00F5D4" />
+
+</div>
+
+---
+
+## `06 // CONNECT WITH ME`
 
 <div align="center">
 
 <a href="https://github.com/me-Aimantariq">
-<img src="https://img.shields.io/badge/GitHub-Follow_Me-00FFB3?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/GitHub-Follow%20My%20Journey-101B3D?style=for-the-badge&logo=github&logoColor=00F5D4" />
 </a>
 
-</div>
+<br/><br/>
 
----
+### ✨ Thanks for visiting my profile!
 
-<div align="center">
+*Keep learning. Keep creating. Keep coding.*
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1000&color=00FFB3&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!;Let's+build+something+amazing." />
-
-### `> DREAM BIG. CODE BIGGER.`
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00CFFF,50:00FFB3,100:050505&height=130&section=footer" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5D4,50:101B3D,100:050816&height=120&section=footer" />
 
 </div>
